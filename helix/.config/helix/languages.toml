@@ -1,0 +1,36 @@
+[language-server.rust-analyzer]
+command = "rust-analyzer"
+
+[language-server.pylsp]
+command = "pylsp"
+
+[language-server.pylsp.config.pylsp.plugins.ruff]
+enabled = true
+
+[language-server.pylsp.config.pylsp.plugins.rope]
+enabled = true
+
+[language-server.pylsp.config.pylsp.plugins.black]
+enabled = false
+
+[language-server.nil]
+command = "nil"
+
+[[language]]
+name = "rust"
+language-servers = ["rust-analyzer"]
+auto-format = true
+
+[[language]]
+name = "python"
+language-servers = ["pylsp"]
+auto-format = true
+
+[[language]]
+name = "nix"
+language-servers = ["nil"]
+auto-format = true
+
+[[language]]
+name = "c"
+auto-format = true

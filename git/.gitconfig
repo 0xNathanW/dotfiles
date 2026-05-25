@@ -1,0 +1,15 @@
+[user]
+    name = 0xNathanW
+    email = nathan.warren465@gmail.com
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = true
+
+[core]
+    excludesfile = /home/nathan/.gitignore_global
+
+[includeIf "gitdir:~/Dev/ct/"]
+    path = ~/Dev/ct/.gitconfig
