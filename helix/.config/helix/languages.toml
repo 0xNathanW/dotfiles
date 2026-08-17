@@ -19,7 +19,7 @@ command = "nil"
 [[language]]
 name = "rust"
 language-servers = ["rust-analyzer"]
-auto-format = true
+auto-format = false
 
 [[language]]
 name = "python"
@@ -33,4 +33,9 @@ auto-format = true
 
 [[language]]
 name = "c"
+auto-format = true
+
+[[language]]
+name = "json"
+formatter = { command = "jq", args = ["."] }
 auto-format = true
