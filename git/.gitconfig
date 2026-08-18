@@ -8,6 +8,9 @@
 [pull]
     rebase = true
 
+[push]
+    useForceIfIncludes = true
+
 [core]
     excludesfile = /home/nathan/.gitignore_global
 
