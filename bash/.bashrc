@@ -53,5 +53,5 @@ fi
 if command -v zellij >/dev/null 2>&1 \
    && [ -t 0 ] && [ -z "$ZELLIJ" ] && [ "$TERM" != "linux" ] \
    && [ "$TERM" != "dumb" ]; then
-    zellij attach -c
+    zellij
 fi
