@@ -13,6 +13,3 @@
 
 [core]
     excludesfile = /home/nathan/.gitignore_global
-
-[includeIf "gitdir:~/Dev/ct/"]
-    path = ~/Dev/ct/.gitconfig
