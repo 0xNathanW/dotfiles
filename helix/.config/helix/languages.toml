@@ -22,25 +22,25 @@ auto-format = true
 command = "gopls"
 
 
+# Python
+[[language]]
+name = "python"
+language-servers = ["pylsp"]
+auto-format = true
+
 [language-server.pylsp]
 command = "pylsp"
 
 [language-server.pylsp.config.pylsp.plugins.ruff]
 enabled = true
-
-[language-server.pylsp.config.pylsp.plugins.rope]
-enabled = true
+formatEnabled = true
 
 [language-server.pylsp.config.pylsp.plugins.black]
 enabled = false
 
+
 [language-server.nil]
 command = "nil"
-
-[[language]]
-name = "python"
-language-servers = ["pylsp"]
-auto-format = true
 
 [[language]]
 name = "nix"
