@@ -1,9 +1,3 @@
-[ -f "$HOME/.bashrc" ] && . "$HOME/.bashrc"
-
-# Get the aliases and functions
-if [ -f ~/.bashrc ]; then
-    . ~/.bashrc
+if [ -f "$HOME/.bashrc" ]; then
+    . "$HOME/.bashrc"
 fi
-
-# User specific environment and startup programs
-. "$HOME/.cargo/env"

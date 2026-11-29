@@ -12,4 +12,4 @@
     useForceIfIncludes = true
 
 [core]
-    excludesfile = /home/nathan/.gitignore_global
+    excludesfile = ~/.gitignore_global
