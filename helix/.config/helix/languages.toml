@@ -11,6 +11,17 @@ command = "rust-analyzer"
 command = "clippy"
 
 
+# Go
+[[language]]
+name = "go"
+language-servers = ["gopls"]
+formatter = { command = "gofmt" }
+auto-format = true
+
+[language-server.gopls]
+command = "gopls"
+
+
 [language-server.pylsp]
 command = "pylsp"
 
