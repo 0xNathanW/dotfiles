@@ -37,21 +37,3 @@ formatEnabled = true
 
 [language-server.pylsp.config.pylsp.plugins.black]
 enabled = false
-
-
-[language-server.nil]
-command = "nil"
-
-[[language]]
-name = "nix"
-language-servers = ["nil"]
-auto-format = true
-
-[[language]]
-name = "c"
-auto-format = true
-
-[[language]]
-name = "json"
-formatter = { command = "jq", args = ["."] }
-auto-format = true
