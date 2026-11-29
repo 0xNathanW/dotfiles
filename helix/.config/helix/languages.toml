@@ -1,5 +1,15 @@
+# Rust
+[[language]]
+name = "rust"
+language-servers = ["rust-analyzer"]
+auto-format = true
+
 [language-server.rust-analyzer]
 command = "rust-analyzer"
+
+[language-server.rust-analyzer.config.check]
+command = "clippy"
+
 
 [language-server.pylsp]
 command = "pylsp"
@@ -15,11 +25,6 @@ enabled = false
 
 [language-server.nil]
 command = "nil"
-
-[[language]]
-name = "rust"
-language-servers = ["rust-analyzer"]
-auto-format = false
 
 [[language]]
 name = "python"
