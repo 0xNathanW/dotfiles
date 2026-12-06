@@ -165,3 +165,11 @@ default_floating_size_px = { width = 800, height = 600 }
 "Mod+Ctrl+7" = "column-move-to-workspace 7"
 "Mod+Ctrl+8" = "column-move-to-workspace 8"
 "Mod+Ctrl+9" = "column-move-to-workspace 9"
+
+# Choose the active workspace's layout, then return to normal bindings.
+"Mod+Shift+W" = { action = "submap layout", repeat = false }
+"submap[layout],S" = { action = "workspace-set-layout scrolling", submap = "reset" }
+"submap[layout],D" = { action = "workspace-set-layout dwindle", submap = "reset" }
+"submap[layout],M" = { action = "workspace-set-layout master", submap = "reset" }
+"submap[layout],F" = { action = "workspace-set-layout stacking", submap = "reset" }
+"submap[layout],Escape" = "submap reset"
