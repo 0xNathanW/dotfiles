@@ -122,6 +122,7 @@ default_floating_size_px = { width = 800, height = 600 }
 "Mod+Shift+Ctrl+J" = "column-move-to-output-down"
 "Mod+Shift+Ctrl+K" = "column-move-to-output-up"
 "Mod+Shift+Ctrl+L" = "column-move-to-output-right"
+"Mod+Tab" = { action = "workspace-focus-last", repeat = false }
 "Mod+U" = "workspace-next"
 "Mod+I" = "workspace-previous"
 "Mod+Page_Down" = "workspace-next"
